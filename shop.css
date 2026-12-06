@@ -1,0 +1,283 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: #332522;
+  background: #fffaf7;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+.announcement {
+  background: #641f32;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+.site-header {
+  background: #fffaf7;
+  padding: 22px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+  border-bottom: 1px solid #eadbd4;
+}
+
+.logo {
+  color: #641f32;
+  font: bold 27px Georgia, serif;
+  letter-spacing: 3px;
+}
+
+.logo span {
+  display: block;
+  font: 8px Arial, sans-serif;
+  letter-spacing: 2px;
+  text-align: center;
+  margin-top: 5px;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+nav a {
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+
+nav a:hover {
+  color: #a35b68;
+}
+
+/* Main banner */
+.hero {
+  min-height: 430px;
+  display: flex;
+  align-items: center;
+  background: #eee5df;
+}
+
+.hero-text {
+  width: 50%;
+  padding: 50px 8%;
+}
+
+.eyebrow {
+  color: #8b5360;
+  font-size: 11px;
+  letter-spacing: 2px;
+  margin-bottom: 15px;
+}
+
+.hero h1 {
+  font: normal 48px/1.15 Georgia, serif;
+  margin-bottom: 18px;
+}
+
+.hero h1 em {
+  color: #8b5360;
+}
+
+.hero-text > p:not(.eyebrow) {
+  color: #6e625d;
+  line-height: 1.7;
+  margin-bottom: 25px;
+}
+
+.shop-link {
+  display: inline-block;
+  background: #641f32;
+  color: white;
+  padding: 13px 22px;
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+
+.hero img {
+  width: 50%;
+  height: 430px;
+  object-fit: cover;
+  object-position: center 25%;
+}
+
+
+.collection {
+  padding: 65px 5%;
+}
+
+.collection:nth-of-type(even) {
+  background: #f6eeea;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.section-title h2 {
+  color: #641f32;
+  font: normal 34px Georgia, serif;
+  margin-bottom: 10px;
+}
+
+.section-title > p:last-child {
+  color: #766964;
+  font-size: 14px;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px 22px;
+}
+
+.product-card {
+  background: white;
+  border: 1px solid #eee3dd;
+}
+
+.product-card img {
+  display: block;
+  width: 100%;
+  height: 390px;
+  object-fit: cover;
+  object-position: center top;
+}
+
+.product-info {
+  padding: 18px;
+}
+
+.type-tag {
+  color: #98636c;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  margin-bottom: 9px;
+}
+
+.product-info h3 {
+  font: normal 18px Georgia, serif;
+  margin-bottom: 8px;
+}
+
+.product-info > p:not(.type-tag):not(.price) {
+  color: #786d68;
+  font-size: 13px;
+  line-height: 1.5;
+  min-height: 40px;
+}
+
+.price {
+  color: #641f32;
+  font-size: 17px;
+  font-weight: bold;
+  margin: 15px 0;
+}
+
+.product-info button {
+  width: 100%;
+  background: #641f32;
+  color: white;
+  border: 1px solid #641f32;
+  padding: 12px;
+  font-size: 11px;
+  letter-spacing: 1px;
+  cursor: pointer;
+}
+
+.product-info button:hover {
+  background: white;
+  color: #641f32;
+}
+
+
+footer {
+  background: #641f32;
+  color: white;
+  text-align: center;
+  padding: 35px 15px;
+}
+
+footer h2 {
+  font: normal 24px Georgia, serif;
+  letter-spacing: 4px;
+  margin-bottom: 10px;
+}
+
+footer p {
+  font-size: 12px;
+  margin: 7px;
+}
+
+
+@media (max-width: 900px) {
+  .site-header {
+    flex-direction: column;
+  }
+
+  nav {
+    justify-content: center;
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .hero {
+    flex-direction: column;
+  }
+
+  .hero-text,
+  .hero img {
+    width: 100%;
+  }
+
+  .hero-text {
+    padding: 45px 8%;
+  }
+
+  .hero h1 {
+    font-size: 38px;
+  }
+
+  .hero img {
+    height: 350px;
+  }
+
+  .product-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .product-card img {
+    height: 420px;
+  }
+
+  nav {
+    gap: 13px;
+  }
+
+  nav a {
+    font-size: 10px;
+  }
+
+  .collection {
+    padding: 45px 6%;
+  }
+}
